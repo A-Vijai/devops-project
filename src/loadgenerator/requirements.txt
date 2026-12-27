@@ -8,7 +8,7 @@ brotli==1.2.0
     # via geventhttpclient
 certifi==2025.8.3
     # via
-    #   geventhttpclient
+    #  # geventhttpclient
     #   requests
 charset-normalizer==3.4.3
     # via requests
