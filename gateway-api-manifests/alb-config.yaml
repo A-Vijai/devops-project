@@ -1,0 +1,12 @@
+# lbconfig.yaml
+apiVersion: gateway.k8s.aws/v1beta1
+kind: LoadBalancerConfiguration
+metadata:
+  name: app-gw-lbconfig
+  namespace: default
+spec:
+  scheme: internet-facing
+  listenerConfigurations:
+    - protocolPort: HTTPS:443
+      defaultCertificate:arn:aws:acm:ap-south-1:637901816609:certificate/7f5d99d6-5e63-4c87-8216-65ed062b46e2
+ 
