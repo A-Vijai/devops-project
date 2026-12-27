@@ -18,38 +18,38 @@
 
 images:
   adservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/adservice
+    repository: ghcr.io/a-Vijai/microservices-demo/adservice
     # Overrides the image tag whose default is the chart appVersion.
     tag: v0.10.4
   cartservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/cartservice
+    repository: ghcr.io/a-Vijai/microservices-demo/cartservice
     tag: v0.10.4
   checkoutservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/checkoutservice
+    repository: ghcr.io/a-Vijai/microservices-demo/checkoutservice
     tag: v0.10.4
   currencyservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/currencyservice
+    repository: ghcr.io/a-Vijai/microservices-demo/currencyservice
     tag: v0.10.4
   emailservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/emailservice
+    repository: ghcr.io/a-Vijai/microservices-demo/emailservice
     tag: v0.10.4
   frontend:
-    repository: ghcr.io/A-Vijai/microservices-demo/frontend
+    repository: ghcr.io/a-Vijai/microservices-demo/frontend
     tag: v0.10.4
   loadgenerator:
-    repository: ghcr.io/A-Vijai/microservices-demo/loadgenerator
+    repository: ghcr.io/a-Vijai/microservices-demo/loadgenerator
     tag: v0.10.4
   paymentservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/paymentservice
+    repository: ghcr.io/a-Vijai/microservices-demo/paymentservice
     tag: v0.10.4
   productcatalogservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/productcatalogservice
+    repository: ghcr.io/a-Vijai/microservices-demo/productcatalogservice
     tag: v0.10.4
   recommendationservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/recommendationservice
+    repository: ghcr.io/a-Vijai/microservices-demo/recommendationservice
     tag: v0.10.4
   shippingservice:
-    repository: ghcr.io/A-Vijai/microservices-demo/shippingservice
+    repository: ghcr.io/a-Vijai/microservices-demo/shippingservice
     tag: v0.10.4
 
 serviceAccounts:
