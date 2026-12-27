@@ -14,7 +14,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-# [START gke_paymentservice_genproto] #
+# [START gke_paymentservice_genproto] ##
 
 # protos are loaded dynamically for node, simply copies over the proto.
 mkdir -p proto
